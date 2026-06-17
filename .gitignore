@@ -1,0 +1,34 @@
+# Environment / secrets
+.env
+*.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Project data (uploaded files, vector store, metadata)
+data/uploaded_files/
+data/chromadb/
+data/metadata.json
+
+# Local model caches (HuggingFace embeddings, etc.)
+.cache/
+*.onnx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
