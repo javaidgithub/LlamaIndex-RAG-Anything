@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/3d29e9ce-8416-464b-96b1-1b77a41ce525
+
 # RAG Chatbot
 
 Multi-file RAG chatbot: Streamlit UI, Docling parsing, LlamaIndex ingestion/retrieval, ChromaDB persistence, multi-provider LLM factory (OpenAI, Gemini, Groq, OpenRouter).
