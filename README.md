@@ -1,6 +1,8 @@
 
 
-https://github.com/user-attachments/assets/3d29e9ce-8416-464b-96b1-1b77a41ce525
+https://github.com/user-attachments/assets/1ff639c6-5454-4ab8-b02d-029030e2e922
+
+
 
 # RAG Chatbot
 
